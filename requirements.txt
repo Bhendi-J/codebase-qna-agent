@@ -1,0 +1,8 @@
+Flask
+gitpython
+tree-sitter==0.21.3
+tree-sitter-python==0.21.0
+sentence-transformers
+faiss-cpu
+requests
+python-dotenv
